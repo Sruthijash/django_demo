@@ -1,0 +1,22 @@
+Virtual Environment
+
+venv/
+*.pyc
+
+Database
+
+db.sqlite3
+*.sqlite3
+
+Django files
+
+*.log
+*.pot
+*.mo
+*.js.map
+local_settings.py
+.DS_Store
+
+Scraper output
+
+ibps_jobs.csv
